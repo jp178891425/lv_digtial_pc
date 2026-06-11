@@ -1,0 +1,1333 @@
+         U AudioHfVolSet
+         U BBMatchReport
+         U BtCntClkSet
+         U BtFreqOffsetAdjustComplete
+         U BtHfTaskPause
+         U BtReconnectStartIsReady
+         U CtxSave
+         U DelayExitBtHfModeCancel
+         U DelayExitBtHfModeSet
+         U EnterBtHfMode
+         U ExitBtHfMode
+         U GetBtPlayState
+         U GetValidSbcDataSize
+         U OLED_Clear
+         U OLED_Init
+         U OLED_ShowChar
+         U btStackConfigParams
+         U getBtHfModeEnterFlag
+         U hfMode3WayActiveCallState
+         U hfModeRestart
+         U hfModeSuspend
+         U osPortMalloc
+         U set_a2dp_stream_suspend
+         U update_btDdb
+00000000 a EILM_BEGIN
+00000000 a NDS_SAG_LMA_EILM
+00000000 W _ITB_BASE_
+00000000 W _RELAX_END_	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:47
+00000000 R flash_data	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/flash_boot.c:9
+00010000 T _start	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:47
+00010000 t exception_vector	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:47
+000100a4 t exception_vector_end	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:379
+000100a4 T stub	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:378
+00010108 t FlashXmcResumeTimeGet
+00010124 t flash_udelay
+000101a0 t flash_delayms
+000101ba t FshcGpioSet
+000101dc t FshcInit
+000101f6 t FshcSendCmd
+0001022a t FshcSpiIOModeCfg
+00010512 t SpiFlashResetCRM
+0001054e t SpiFlashResume
+00010582 t SpiFlashSuspend
+000105b6 t SpiFlashReadId
+000107b8 t SpiFlashReadStatus
+0001085e t SpiFlashIsBusy
+0001087a t SpiFlashWriteStatus
+00010a08 t SpiFlashIOModeCfg
+00010aca t SpiFlashDeepPowerDown
+00010b0e t SpiFlashReleaseFromDeepPowerDown
+00010b42 t SpiFlashWriteUnLock
+00010ca8 t SpiFlashWriteLock
+00010e18 t Flash_GIE_STATE_GET
+00010e20 T IsFlashBusy
+00010e2c T SetFlashBusy
+00010e34 T ClearFlashBusy
+00010e3c T Fshc_WDG_Feed
+00010e4a t Flash_Memset
+00010e5a T FshcClkSwitch
+00010f0a T SpiFlashResumDelaySet
+00010f7e T SpiFlashClkSwitch
+00010f92 t flash_exit_2bitcrm
+00010fbc T ByteRecombineToDword
+00010fd8 T SpiFlashRead
+00011118 T SpiFlashEraseResume
+000111b0 T SpiFlashWrite
+000114d0 T SpiFlashGetStatus
+00011506 T SpiFlashFshcStatusSetIdle
+00011552 T SpiFlashErase
+00011724 T FlashErase
+00011810 T SpiFlashInit
+00011918 T SpiFlashInfoGet
+0001191e T SpiFlashReadUniqueID
+000119f8 T SpiFlashIOCtrl
+00011ac4 r SpiFlash
+00011b78 T em_rd
+00011b86 T em_wr
+00011b98 T em_set
+00011baa T em_rd32p
+00011bb8 T em_wr32p
+00011bc6 T em_rd16p
+00011bd4 T em_wr16p
+00011be2 T em_rd8p
+00011bec T em_wr8p
+00011bf8 T set_bt_bdaddr
+00011c12 T co_read32
+00011c16 T co_read16
+00011c1a T co_write32
+00011c1e T co_write16
+00011c22 T co_write8
+00011c26 T co_read16p
+00011c30 T co_read24p
+00011c40 T co_write24p
+00011c4e T co_read32p
+00011c64 T co_write32p
+00011c78 T co_write16p
+00011c80 T co_bdaddr_compare
+00011c9a T co_slot_to_duration
+00011ca6 T co_nb_good_channels
+00011cd0 R co_null_bdaddr
+00011cd8 R co_sca2ppm
+00011ce8 R one_bits
+00011cf8 t ISR_TABLE	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:62
+00011d74 t OS_Trap_TLB_Fill	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:104
+00011d88 t OS_Trap_PTE_Not_Present	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:108
+00011d9c t OS_Trap_TLB_Misc	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:112
+00011db0 t OS_Trap_TLB_VLPT_Miss	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:117
+00011dc4 t OS_Trap_Machine_Error	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:121
+00011dd8 t OS_Trap_Debug_Related	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:125
+00011dec t OS_Trap_General_Exception	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:129
+00011e00 t OS_Trap_Syscall	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:133
+00011e14 t OS_Trap_Int_Comm	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:136
+00011f00 t OS_Trap_Interrupt_HW0	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:146
+00011f0c t OS_Trap_Interrupt_HW1	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:151
+00011f18 t OS_Trap_Interrupt_HW2	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:156
+00011f24 t OS_Trap_Interrupt_HW3	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:161
+00011f30 t OS_Trap_Interrupt_HW4	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:166
+00011f3c t OS_Trap_Interrupt_HW5	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:177
+00011f64 t OS_Trap_Interrupt_HW6	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:182
+00011f70 t OS_Trap_Interrupt_HW7	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:187
+00011f7c t OS_Trap_Interrupt_HW8	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:192
+00011f88 t OS_Trap_Interrupt_HW9	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:197
+00011f94 t OS_Trap_Interrupt_HW10	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:202
+00011fa0 t OS_Trap_Interrupt_HW11	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:207
+00011fac t OS_Trap_Interrupt_HW12	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:212
+00011fb8 t OS_Trap_Interrupt_HW13	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:217
+00011fc4 t OS_Trap_Interrupt_HW14	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:222
+00011fd0 t OS_Trap_Interrupt_HW15	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:227
+00011fdc t OS_Trap_Interrupt_HW16	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:232
+00011fe8 t OS_Trap_Interrupt_HW17	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:237
+00011ff4 t OS_Trap_Interrupt_HW18	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:242
+00012000 t OS_Trap_Interrupt_HW19	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:247
+0001200c t OS_Trap_Interrupt_HW20	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:252
+00012018 t OS_Trap_Interrupt_HW21	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:257
+00012024 t OS_Trap_Interrupt_HW22	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:262
+00012030 t OS_Trap_Interrupt_HW23	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:267
+0001203c t OS_Trap_Interrupt_HW24	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:272
+00012048 t OS_Trap_Interrupt_HW25	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:277
+00012054 t OS_Trap_Interrupt_HW26	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:282
+00012060 t OS_Trap_Interrupt_HW27	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:287
+0001206c t OS_Trap_Interrupt_HW28	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:292
+00012078 t OS_Trap_Interrupt_HW29	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:297
+00012084 t OS_Trap_Interrupt_HW30	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:302
+00012090 t OS_Trap_Interrupt_HW31	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:307
+0001209c t ___start	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/crt0.S:327
+000120ec T OS_Trap_Interrupt_SWI	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/os_cpu_a.S:110
+0001224c T Clock_DeepSleepSysClkSelect
+0001234e T Power_GotoDeepSleep
+0001243c T Clock_CoreClkDivSet
+00012454 T Clock_CoreClkDivGet
+0001245e T Clock_SysClkDivGet
+0001247c T Clock_PllFreqGet
+00012482 T Clock_APllFreqGet
+00012488 T Clock_CoreClockFreqGet
+000124f4 T Clock_SysClockFreqGet
+0001252a T Clock_SysClkDivSet
+00012584 T GPIO_RegOneBitSet
+00012594 T GPIO_RegOneBitClear
+000125a8 T DelayMs
+000125fa T __udelay
+0001264c T Timer_InterruptFlagClear
+00012700 T I2C_Interrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/my_i2c_driver.c:45
+000127d4 T SystickInterrupt	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/portISR.c:102
+00012818 T DMA0_Interrupt
+00012898 T DMA1_Interrupt
+00012932 T DMA2_Interrupt
+000129cc T DMA3_Interrupt
+00012a66 T DMA4_Interrupt
+00012b00 T DMA5_Interrupt
+00012b9a T DMA6_Interrupt
+00012c34 T DMA7_Interrupt
+00012cce T GetSysTick1MsCnt
+00012cd4 T PastTimeGet
+00012ce8 T TimeOutSet
+00012d08 T IsTimeOut
+00012dbe W UART1_Interrupt
+00012e44 t ld_acl_clk_isr
+00012ed6 t ld_acl_rx.constprop.12
+0001327a T BT_Interrupt
+0001333c t LineInPlayModeStopped	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:559
+00013370 t LineInPlayModeCreating.isra.0	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:402
+0001339c t LineInPlayModeStarting.isra.1	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:437
+000133f4 T LineInPlayResRelease	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:175
+0001347c T LineInPlayResMalloc	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:214
+000134d8 T LineInPlayResInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:244
+00013538 t LineInPlayEntrance	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:584
+0001379c T LineInPlayCreate	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:870
+000138bc T LineInPlayStart	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:895
+000138e4 T LineInPlayStop	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:929
+0001392c T LineInPlayKill	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:955
+000139d0 T GetLineInMessageHandle	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:1034
+000139e0 T LineInSourceIsNeedCurrentUnmute	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:1045
+000139f8 T LineInSourceUnmuteSet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:1055
+00013a18 t NextModeProcess.isra.0	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:850
+00013a50 T EndModeExit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:1439
+00013bc0 T CommonMsgProccess	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:1715
+000140ac T MainAppTaskStart	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:3746
+0001410c T GetMainMessageHandle
+00014114 T GetSystemMode
+0001411c T SoftFlagRegister
+00014128 T SoftFlagDeregister
+00014138 T SoftFlagGet
+00014148 T SysVarInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:3795
+000142a4 T AudioResRelease	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:4292
+000143b4 T AudioResMalloc	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:4462
+00014484 T AudioResInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:4651
+0001451c t MainAppTaskEntrance
+0001516c T SamplesFrameUpdataMsg	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:4742
+00015194 T EffectUpdataMsg	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:4756
+000151bc T ResourceRegister
+000151c8 T ResourceDeregister	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/mode_switch_api.c:148
+000151d8 T ResourceValue
+000151e0 T ResourcePreSet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/mode_switch_api.c:161
+000151f0 T ModeResumeMask	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/mode_switch_api.c:192
+0001520c T WaitingPlayStateSet
+00015268 T LineInStateSet
+000152c4 T ModeStateSet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/mode_switch_api.c:595
+000152f4 T GetAppMessageHandle	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/mode_switch_api.c:686
+00015328 T AppStateMsgAck	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/mode_switch_api.c:777
+000154bc T FindPriorityMode	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/mode_switch_api.c:842
+00015510 T FindResourceMode	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/mode_switch_api.c:866
+00015568 T CheckModeResource
+00015594 T NextAppMode	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/mode_switch_api.c:904
+000155a4 T FindModeByPlugInMsg	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/mode_switch_api.c:934
+000155f8 T ModeNameStr	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/mode_switch_api.c:960
+00015610 t WaitingPlayModeStopped	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/waiting_mode.c:351
+00015644 t WaitingPlayModeCreating.isra.0	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/waiting_mode.c:242
+00015670 t WaitingPlayModeStarting.isra.1	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/waiting_mode.c:278
+000156a4 T WaitingPlayPermissionMode	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/waiting_mode.c:367
+000156cc t WaitingPlayEntrance	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/waiting_mode.c:379
+000157d8 T WaitingPlayCreate	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/waiting_mode.c:520
+0001588c T WaitingPlayStart	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/waiting_mode.c:545
+000158b4 T WaitingPlayStop	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/waiting_mode.c:579
+000158dc T WaitingPlayKill	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/waiting_mode.c:590
+0001593c T GetWaitingPlayMessageHandle	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/waiting_mode.c:650
+0001594c T AudioCoreSourceFreqAdjust	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_adjust.c:116
+00015a8c t AudioEffectExpanderInit.part.0	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:2465
+00015afc t AudioEffectSilenceDectorInit.part.1	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:2748
+00015b5c t AudioEffectEQInit.part.2	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:4113
+00015bf0 t AudioEffectEQFilterConfig.part.3	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:4181
+00015c08 T AudioEffectsAllDisable	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:169
+00015cc4 T AudioEffectsDeInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:371
+00015e80 T AudioEffectsInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:892
+00015f4c T AudioEffectExciterInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:2365
+00015f50 T AudioEffectExciterConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:2408
+00015f54 T AudioEffectAecInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:2429
+00015f58 T AudioEffectExpanderInit
+00015f68 T AudioEffectExpanderConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:2511
+00015f9c T AudioEffectExpanderThresholdConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:2531
+00015fbc T AudioEffectFreqShifterInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:2552
+00015fc0 T AudioEffectFreqShifterConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:2583
+00015fc4 T AudioEffectHowlingSuppressorInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:2636
+00015fc8 T AudioEffectHowlingSuppressorConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:2667
+00015fcc T AudioEffectSilenceDectorInit
+00015fdc T AudioEffectPitchShifterInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:2791
+00015fe0 T AudioEffectPitchShifterConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:2903
+00015fe4 T AudioEffectAutoTuneInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:2954
+00015fe8 T AudioEffectAutoTuneConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:3017
+00015fec T AudioEffectVoiceChangerInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:3041
+00015ff0 T AudioEffectVoiceChangerConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:3084
+00015ff4 T AudioEffectEchoInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:3164
+00015ff8 T AudioEffectEchoConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:3228
+00015ffc T AudioEffectReverbInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:3251
+00016000 T AudioEffectReverbConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:3315
+00016004 T AudioEffectPlateReverbInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:3343
+00016008 T AudioEffectPlateReverbHighcutModulaConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:3416
+0001600c T AudioEffectPlateReverbConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:3435
+00016010 T AudioEffectVocalCutInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:3590
+00016014 T AudioEffectVocalRemoveInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:3633
+00016018 T AudioEffectVocalRemoveConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:3694
+0001601c T AudioEffectDRCInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:4048
+00016020 T AudioEffectDRCConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:4095
+00016024 T AudioEffectEQInit
+00016034 T AudioEffectEQPregainConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:4162
+0001604c T AudioEffectEQFilterClearBufConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:4193
+00016078 T AudioEffectExpanderApply	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:4869
+0001608c T AudioEffectSilenceDectorApply	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:4974
+000160b0 T AudioEffectPregainApply	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:5032
+00016150 T AudioEffectEQApply	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:6020
+000161c8 T GetAudioEffectMaxValue	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:6892
+00016208 T MusicBassTrebAjust	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:6949
+0001624c T MusicEqGainSet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:6965
+000162a0 T MicEqFreqSet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:6976
+000162a4 T Communication_Effect_GetPcSta	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:7151
+000162d0 T Communication_Effect_SetPcSta	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:7171
+00016304 T Communication_Effect_IsUpdataToPC	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:7195
+0001630c T Communication_Effect_DraPost_page1	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:140
+00016310 T Communication_Effect_DraPost_page2	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:314
+00016314 T Communication_Effect_DraPost_page3	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:399
+00016318 T Communication_Effect_DraPost_page4	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:536
+0001631c T Communication_Effect_DraPost_page5	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:676
+00016320 T Communication_Effect_PhaseShifter	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:835
+00016324 T Communication_Effect_HowlingGuard	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:924
+00016328 T Communication_Effect_Chorus2	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:1046
+0001632c T Communication_Effect_DCBlocker	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:1238
+00016330 T Communication_Effect_VBSurround	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:1321
+00016334 T Communication_Effect_ButterWorth	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:1405
+00016338 T Communication_Effect_DynamicEQ	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:1544
+0001633c T Communication_Effect_LRBalancer	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:1728
+00016340 T Communication_Effect_HowlingSpecified	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:1832
+00016344 T Communication_Effect_HowlingSpecified_1	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_class.c:1970
+00016348 T EffectPcmBufMalloc	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_process.c:59
+000163bc T EffectPcmBufRelease	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_process.c:145
+000163fc T EffectPcmBufClear	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_process.c:208
+00016430 T GetAudioEffName	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_process.c:302
+00016494 T LoadAudioParamas
+00016544 T AudioEffectModeSel	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_process.c:455
+000165c4 T AudioMusicProcess	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_process.c:1871
+0001671c T AudioNoAppProcess	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_process.c:3635
+00016778 T AudioPlayerSinkMuteRemind	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:113
+00016794 T IsAudioPlayerMute
+0001679c T AudioPlayerMenu	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:197
+00016820 T AudioPlayerMenuCheck	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:269
+00016874 T SystemAppSourceVolSet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:898
+00016888 T SystemVolSet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:903
+000168c8 T AudioPlayerMute
+00016920 T AudioMusicVolUp	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:292
+000169a4 T AudioMusicVolDown	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:409
+00016a24 T AudioMicVolUp	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:580
+00016a84 T AudioMicVolDown	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:614
+00016ae0 T SystemVolUp	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:646
+00016c28 T SystemVolDown	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:777
+00016d70 T AudioEffectParamSync	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:1066
+00016da0 T SetRecMusic	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:1221
+00016de4 T Communication_Effect_Init	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:466
+00016f28 T Communication_Effect_Init_BTHFP	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:1083
+00016f4c T GetAudioLibVer	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:1184
+00016f88 T Communication_Effect_0x00	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:1206
+00016fe4 T Comm_Effect_0x01
+000170e8 T Communication_Effect_0x01
+000171f0 T Communication_Effect_0x02	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:1318
+000172fc T Communication_Effect_0xfc
+000173e0 T Comm_PGA0_0x03	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:1410
+000177b8 T Communication_Effect_0x03
+00017a08 T Comm_ADC0_0x04	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:1703
+00017c6c T Communication_Effect_0x04
+00017da8 T Comm_PGA1_0x06	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:1885
+00017ef4 T Communication_Effect_0x06
+00018020 T Comm_ADC1_0x07	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:2003
+00018294 T Communication_Effect_0x07
+000183d0 T Comm_AGC1_0x08	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:2185
+000186cc T Communication_Effect_0x08
+00018848 T Comm_DAC0_0x09	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:2349
+00018b74 T Communication_Effect_0x09
+00018cf0 T Comm_DAC1_0x0A	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:2567
+00018fec T Communication_Effect_0x0A
+00019168 T Comm_I2S0_0x0B	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:2780
+0001942c T Communication_Effect_0x0B
+00019578 T Comm_I2S1_0x0C	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:2996
+00019840 T Communication_Effect_0x0C
+0001998c T Comm_SPDIF_0x0D
+000199f8 T Communication_Effect_0x0D
+00019ae4 T MV_UserReadData
+00019b74 T MV_UserWriteData
+00019ca0 T Communication_Effect_0x11	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:3395
+00019fb4 T Communication_Effect_0x80
+0001a100 T Communication_Effect_0xff
+0001a1d8 T Communication_Effect_GainControl	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:3683
+0001a2f0 T Comm_Effect_AutoTune
+0001a3fc T Communication_Effect_AutoTune	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:3800
+0001a4dc T Communication_Effect_PitchShifter	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:3849
+0001a670 T Comm_Effect_Reverb	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:4036
+0001a884 T Communication_Effect_Reverb	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:4156
+0001a994 T Communication_Effect_SilenceDector	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:4205
+0001aa54 T Communication_Effect_HarmonicExciter	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:4953
+0001ac60 T Communication_Effect_Vocal_Cut	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:5055
+0001ad98 T Communication_Effect_Vocal_Remove	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:5127
+0001af68 T Communication_Effect_Phase	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:5378
+0001b038 T Communication_Effect_PlateReverb	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:5427
+0001b42c T Communication_Effect_Echo	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:7004
+0001b8d8 T Communication_Effect_VoiceChanger	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:7210
+0001ba7c T Comm_Effect_Expander	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:7391
+0001bc04 T Commuinication_Effect_Expander	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:7491
+0001bcf4 T Communication_Effect_FreqShifter	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:7538
+0001be40 T Communication_Effect_HowlingDector	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:7705
+0001bf50 T Comm_Effect_DRC	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:7862
+0001c4c0 T Commuinication_Effect_DRC	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:8176
+0001c748 T Communication_Effect_EQ	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:8247
+0001cc30 T Communication_Effect_AEC	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:8485
+0001cd4c T Communication_Effect_After_0x80	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:9974
+0001d258 T Communication_Effect_Config	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:10216
+0001d514 T EffectChange	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:10472
+0001d5b0 T AudioEffectListJudge	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:10627
+0001d6d8 T LoadAudioMode	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:10714
+0001d804 T UsbLoadAudioMode	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:10806
+0001d8f8 T HIDUsb_Rx	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:10614
+0001d904 t GlobalSampeRateSet.part.0	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:1234
+0001d990 T GlobalSampeRateSet
+0001d9a0 T GlobalMclkSet
+0001da2c T PrivateMclkSet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:1392
+0001da6c T DefaultParamgsInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:1419
+0001dd60 T CtrlVarsInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:424
+0001e07c T AudioLineSelSet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:1702
+0001e230 T AudioLine3MicSelect	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:1784
+0001e2c8 T AudioAnaChannelSet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:1813
+0001e334 t SaveBakBPInfo	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/breakpoint.c:434
+0001e424 t FindLatestBPBak.isra.0	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/breakpoint.c:300
+0001e570 t LoadBakBPInfo
+0001e61c T BP_GetInfo
+0001e62c T BP_SaveInfo
+0001e750 T BP_LoadInfo	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/breakpoint.c:129
+0001e890 T BackupInfoUpdata	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/breakpoint.c:638
+0001e904 T CodeKeyInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/code_key.c:62
+0001e960 T CodeKeyScan	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/code_key.c:99
+0001e974 T CodeKeyCheckInTimer	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/code_key.c:133
+0001e9fc T GpioInterrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/code_key.c:167
+0001ea00 T usb_device_status
+0001eab4 T DeviceDetect	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/device_detect.c:421
+0001ec58 T InitDeviceDetect	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/device_detect.c:861
+0001ec80 T GetDeviceInitState	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/device_detect.c:920
+0001ec88 T IOKeyInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/io_key.c:71
+0001ed24 T IOKeyScan	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/io_key.c:150
+0001eee4 T KeyInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/key.c:222
+0001eef8 T KeyScan	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/key.c:266
+0001ef68 T SlaveIntExample	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/my_i2c_driver.c:143
+0001efd0 T i2c_init	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/my_i2c_driver.c:163
+0001f010 T MyI2CProcess	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/my_i2c_process.c:15
+0001f0e0 T report_up_grate	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/upgrade.c:62
+0001f158 T Report_Error_Code	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/upgrade.c:88
+0001f160 T Clear_Error_Code	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/upgrade.c:93
+0001f168 T start_up_grate	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/upgrade.c:102
+0001f2a8 T DispInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/display/display.c:32
+0001f2ac T Display	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/display/display.c:38
+0001f308 T Led_init	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/display/led.c:10
+0001f3e8 T Spectrum_GRAM_Fill	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/display/spectrum_display.c:64
+0001f4b8 T Spectrum_Draw	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/display/spectrum_display.c:153
+0001f4d0 T ResetFlagGet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/main.c:157
+0001f570 T Timer2Interrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/main.c:195
+0001f594 T SystemClockInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/main.c:289
+0001f610 T main	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/main.c:503
+0001f79c T AudioCoreSourceEnable	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:444
+0001f7b4 T AudioCoreSourceDisable	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:452
+0001f7cc T AudioCoreSourceMute	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:460
+0001f7f8 T AudioCoreSourceUnmute	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:472
+0001f824 T AudioCoreSourceVolSet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:484
+0001f838 T AudioCoreSinkEnable	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:501
+0001f84c T AudioCoreSinkMute	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:511
+0001f878 T AudioCoreSinkUnmute	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:523
+0001f8a4 T AudioCoreSinkVolSet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:535
+0001f8b8 T AudioCoreProcessConfig	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:553
+0001f8c0 T AudioCoreInit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:571
+0001f8c4 T AudioCoreDeinit	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:576
+0001f8cc T AudioCoreAppSourceVolSet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:895
+0001fadc T AduioCoreSinkVolSet	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:1001
+0001fc78 T AudioProcessMain	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:739
+0001fcdc T AudioCoreRun	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:596
+0001fe74 t AudioCoreServiceEntrance	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_service.c:101
+0001ffb8 T GetAudioCoreServiceMsgHandle	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_service.c:230
+0001ffc0 T GetAudioCoreServiceState	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_service.c:235
+0001ffc8 T AudioCoreServiceCreate	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_service.c:245
+00020058 T AudioCoreServiceStart	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_service.c:295
+00020080 T AudioCoreServicePause	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_service.c:306
+000200a0 T AudioCoreServiceResume	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_service.c:315
+000200c0 T WakeupBtStackService	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/bt_stack_service.c:2046
+000200c4 T BBErrorReport	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/bt_stack_service.c:2050
+000200c8 T DeviceServiceCreate	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/device_service.c:567
+00020118 T GetDeviceMessageHandle	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/device_service.c:606
+00020120 T DeviceServiceStart	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/device_service.c:616
+00020140 T BreakPointSave
+000201c4 T DeviceServiceEntrance	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/device_service.c:168
+000204f8 t DisplayServiceEntrance	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/display_service.c:85
+000205cc T DisplayServiceCreate	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/display_service.c:153
+0002063c T GetDisplayMessageHandle	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/display_service.c:190
+00020644 T DisplayServiceStart	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/display_service.c:200
+00020664 W BLE_Interrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 t Default_Handler	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:53
+00020664 W FFTInterrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 W I2sInterrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 W IRInterrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 W RtcInterrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 W SDIO0_Interrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 W SPIM_Interrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 W SPIS_Interrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 W SWInterrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 W SpdifInterrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 W Timer3Interrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 W Timer4Interrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 W Timer5Interrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 W Timer6Interrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 W UART0_Interrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020664 W WakeupInterrupt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:55
+00020668 T ExceptionCommHandler	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:63
+000208fc T __c_init	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:201
+0002092c T __cpu_init	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:228
+00020a04 T __init	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:365
+00020a44 T GIE_ENABLE	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/interrupt.c:10
+00020a50 T GIE_DISABLE	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/interrupt.c:15
+00020a60 T GIE_STATE_GET	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/interrupt.c:21
+00020a68 T NVIC_EnableIRQ	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/interrupt.c:64
+00020a84 T NVIC_DisableIRQ	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/interrupt.c:76
+00020aa0 T usb_hid_printf_init	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/retarget.c:82
+00020ab0 T putchar	/cygdrive/c/envFiles/AndeSight300RDS/toolchains/nds32le-elf-mculib-v3s/nds32le-elf/include/stdio.h:212
+00020ab4 T nds_write	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/retarget.c:131
+00020ac4 T DetectMic
+00020ac8 T DetectEarPhone
+00020acc T DetectMic3Or4Line
+00020ad0 T MicVolSmoothProcess	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/user/misc.c:657
+00020ad4 T HWDeviceDected_Init	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/user/misc.c:76
+00020ad8 T HWDeviceDected	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/user/misc.c:101
+00020b48 T AudioADC_DigitalInit	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/adc_interface.c:35
+00020d1c T AudioADC_DeInit	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/adc_interface.c:123
+00020d60 T AudioADC0DataLenGet	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/adc_interface.c:191
+00020d78 T AudioADC1DataLenGet	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/adc_interface.c:200
+00020d90 T AudioADC0DataGet	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/adc_interface.c:210
+00020dc8 T AudioADC1DataGet	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/adc_interface.c:230
+00020e00 T AudioDAC_Init	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/dac_interface.c:15
+00021198 T AudioDAC0DataSpaceLenGet	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/dac_interface.c:443
+000211b8 T AudioDAC0DataSet	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/dac_interface.c:458
+000211dc T SarADC_Init	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/sadc_interface.c:12
+0002120c T OTG_DeviceModeSel	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:90
+0002125c T OTG_DeviceGetDescriptor	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:132
+00021408 T OTG_DeviceStandardRequest
+00021524 T OTG_DeviceClassRequest	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:371
+000216c8 T OTG_DeviceRequestProcess	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:517
+000217b4 T audio_decoder_get_lib_version	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/audio/src/audio_decoder_api.c:152
+000217bc T MCUCircular_Config	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/mv_utils/src/mcu_circular_buf.c:20
+000217c8 T MCUCircular_PutData	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/mv_utils/src/mcu_circular_buf.c:41
+00021818 T MCUCircular_GetData	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/mv_utils/src/mcu_circular_buf.c:85
+000218a4 t prvInsertBlockIntoFreeList	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/heap_5s.c:750
+000218f0 T pvPortMalloc	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/heap_5s.c:170
+000219b0 T pvPortMallocFromEnd	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/heap_5s.c:312
+00021a9c T vPortFree	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/heap_5s.c:474
+00021b00 T xPortGetFreeHeapSize	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/heap_5s.c:738
+00021b08 T vPortDefineHeapRegions	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/heap_5s.c:811
+00021c10 T GetCurrentTaskHandle	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/heap_5s.c:924
+00021c24 T DeleteTaskMallocMem	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/heap_5s.c:934
+00021c68 T vListInitialise	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/list.c:75
+00021c7c T vListInitialiseItem	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/list.c:95
+00021c84 T vListInsertEnd	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/list.c:102
+00021c9c T vListInsert	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/list.c:121
+00021ccc T uxListRemove	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/list.c:179
+00021cfc T CtxRestore	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/os_cpu_a.S:70
+00021d90 T vPortEndScheduler	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/port.c:247
+00021dac T pxPortInitialiseStack	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/port.c:147
+00021e8c T xPortStartScheduler	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/port.c:229
+00021ea8 T vPortYield	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/port.c:259
+00021eb8 T vPortEnterCritical	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/port.c:269
+00021ee8 T vPortExitCritical	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/port.c:286
+00021f08 T ulPortSetInterruptMask	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/port.c:298
+00021f1c T vPortClearInterruptMask	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/port.c:319
+00021f28 W vPortISRStartFirstTask	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/portISR.c:81
+00021f2c t prvCopyDataToQueue	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/queue.c:1594
+00021fc4 t prvCopyDataFromQueue	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/queue.c:1664
+00021ff0 t prvUnlockQueue	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/queue.c:1686
+0002208c T xQueueGenericReset
+00022120 T xQueueGenericCreate
+0002217c T xQueueGenericSend	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/queue.c:593
+00022310 T xQueueCreateMutex	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/queue.c:376
+0002237c T xQueueGenericReceive	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/queue.c:1169
+0002252c T vQueueDelete	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/queue.c:1544
+00022574 t prvResetNextTaskUnblockTime
+00022594 t prvAddCurrentTaskToDelayedList
+000225e0 T xTaskGenericCreate
+000227b8 T vTaskDelete	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:696
+0002284c T vTaskStartScheduler	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:1447
+000228b0 T vTaskSuspendAll
+000228bc T pcTaskGetTaskName	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:1723
+000228e4 T xTaskIncrementTick
+000229fc T xTaskResumeAll	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:1574
+00022aec T vTaskDelay	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:870
+00022b40 t prvIdleTask	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:2546
+00022bb0 T vTaskSwitchContext	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:2107
+00022c84 T vTaskPlaceOnEventList	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:2165
+00022cc4 T xTaskRemoveFromEventList	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:2335
+00022d4c T vTaskSetTimeOutState
+00022d74 T xTaskCheckForTimeOut	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:2442
+00022df8 T vTaskMissedYield	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:2491
+00022e00 T xTaskGetCurrentTaskHandle	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:3119
+00022e08 T xTaskGetSchedulerState	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:3136
+00022e20 T vTaskPriorityInherit	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:3164
+00022ea8 T vTaskPriorityDisinherit	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:3227
+00022efc T MessageSend	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:31
+00022f20 T MessageRecv	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:70
+00022f44 T prvInitialiseHeap	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:100
+00022f78 T osSemaphoreMutexCreate	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:125
+00022fdc T osPortMalloc_1	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:177
+00023000 T osPortMallocFromEnd_1	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:194
+00023004 T osPortRemainMem	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:207
+00023008 T osPortFree	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:216
+00023024 T vApplicationIdleHook	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:236
+0002303c T trace_TASK_SWITCHED_IN	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:338
+00023088 T InstantMcpsFull	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:368
+000230bc T trace_TASK_SWITCHED_OUT	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:377
+00023150 T ADC_Enable
+00023162 T ADC_ClockDivSet
+0002317c T ADC_VrefSet
+00023200 T ADC_ModeSet
+00023222 T ADC_Calibration
+0002326e T AudioADC_LREnable
+00023370 T AudioADC_Enable
+0002338e T AudioADC_Disable
+000233d8 T AudioADC_ChannelSwap
+0002340e T AudioADC_HighPassFilterConfig
+00023422 T AudioADC_HighPassFilterSet
+00023458 T AudioADC_Clear
+0002346e T AudioADC_SampleRateGet
+000234f2 T AudioADC_SampleRateSet
+00023628 T AudioADC_FadeTimeSet
+00023684 T AudioADC_FadeEnable
+000236ba T AudioADC_FadeDisable
+000236f0 T AudioADC_DigitalMute
+00023744 T AudioADC_SoftMute
+000237d0 T AudioADC_VolSet
+0002382e T AudioADC_VolSetChannel
+000238a4 T AudioADC_AnaInit
+000238e4 T AudioADC_AnaDeInit
+00023b8a T AudioADC_PGASel
+00023d52 T AudioADC_PGAGainSet
+00023ebe T AudioADC_MicBias1Enable
+00023ee0 T AudioADC_PGAMode
+00023f0e T AudioADC_PGADiffGainSel
+00023f38 T AudioADC_AGCChannelSel
+00023f98 T AudioADC_AGCGainOffset
+00023fb4 T AudioADC_AGCMaxLevel
+00023fd2 T AudioADC_AGCTargetLevel
+00023ff2 T AudioADC_AGCMaxGain
+00024016 T AudioADC_AGCMinGain
+0002403a T AudioADC_AGCFrameTime
+00024058 T AudioADC_AGCHoldTime
+00024084 T AudioADC_AGCAttackStepTime
+000240b0 T AudioADC_AGCDecayStepTime
+000240e6 T AudioADC_AGCNoiseThreshold
+00024100 T AudioADC_AGCNoiseGateEnable
+00024120 T AudioADC_AGCNoiseGateMode
+0002413c T AudioADC_AGCNoiseHoldTime
+00024166 T AudioADC_DynamicElementMatch
+000241c6 T AudioADC_IsOverflow
+000241de T AudioADC_OverflowClear
+00024200 T BACKUP_WriteEnable
+00024216 T BACKUP_WriteDisable
+00024222 T BACKUP_NVMInit
+0002426e T Chip_Version
+00024278 T Chip_VMIDDetectDisable
+0002428a T Chip_Init
+00024340 T Clock_Config
+000243c2 T WaitOscillateWork
+000243dc T Clock_ApbClkDivSet
+000243ee T Clock_USBClkDivSet
+00024400 T Clock_RC32KClkDivSet
+00024412 T Clock_RcFreqGet
+000244b8 T Clock_PllLock
+000245ae T Clock_APllLock
+000246a4 T Clock_SysClkSelect
+00024732 T Clock_USBClkSelect
+0002475e T Clock_UARTClkSelect
+000247b6 T Clock_BTDMClkSelectGet
+000247c4 T Clock_Module1Enable
+000247d4 T Clock_Module2Enable
+000247e4 T Clock_Module3Enable
+000247f4 T Clock_HOSCCurrentSet
+0002480e T Clock_AudioPllClockSet
+0002496a T Clock_AudioPllClockAdjust
+00024990 T Clock_AudioMclkSel
+00024a68 T EnableMPU
+00024aca T DisableMPU
+00024adc T EnableIDCache
+00024b1e T DisableIDCache
+00024b60 T DataCacheInvalidAll
+00024b6a T ICacheInvalidAll
+00024b92 T DataCacheRangeInvalid
+00024bf8 t AudioDAC0_ChannelEnable
+00024c60 t AudioDAC1_ChannelEnable
+00024ca4 T AudioDAC_Enable
+00024cc2 T AudioDAC_Disable
+00024ce0 T AudioDAC_DitherEnable
+00024cfe T AudioDAC_DitherDisable
+00024d1c T AudioDAC_ScrambleEnable
+00024d3a T AudioDAC_ScrambleDisable
+00024d58 T AudioDAC_Pause
+00024d76 T AudioDAC_Run
+00024d94 T AudioDAC_DoutModeSet
+00024dd4 T AudioDAC_EdgeSet
+00024e1a T AudioDAC_ScrambleModeSet
+00024e44 T AudioDAC_DsmOutdisModeSet
+00024e72 T AudioDAC_ZeroNumSet
+00024e86 T AudioDAC_SampleRateGet
+00024f0a T AudioDAC_SampleRateSet
+00025070 T AudioDAC_Reset
+00025092 T AudioDAC_FadeTimeSet
+00025122 T AudioDAC_FadeEnable
+00025154 T AudioDAC_DigitalMute
+00025194 T AudioDAC_VolSet
+000251da T AudioDAC_VmidChargeOp
+00025210 t AudioDAC0_PowerOn
+00025308 t AudioDAC1_PowerOn
+000253bc T AudioDAC_ClkEnable
+000253ea T AudioDAC_FuncReset
+00025418 T AudioDAC_VIMDControl
+0002542a T AudioDAC_SCFMute
+00025470 T AudioDAC_IBSelect
+000254ba T AudioDAC_AllPowerOn
+000255de T AudioDAC_AllChannelEnable
+0002566a T AudioDAC_PowerOn
+0002568c T AudioDAC_ChannelEnable
+000256aa T DMA_ChannelAllocTableSet
+000256bc T DMA_ChannelEnable
+000256e8 T DMA_ChannelDisable
+00025716 T DMA_InterruptFlagClear
+000257bc T DMA_CircularConfig
+000259a0 T DMA_CircularDataLenGet
+00025a12 T DMA_CircularSpaceLenGet
+00025af2 T DMA_CircularWritePtrSet
+00025b26 T DMA_CircularDataPut
+00025c90 T DMA_CircularReadPtrSet
+00025cc2 T DMA_CircularDataGet
+00025e68 T Efuse_ReadData
+00025ece T GPIO_RegOneBitGet
+00025ee2 T GPIO_PortAModeSet
+00026b6c T GPIO_PortBModeSet
+00026de6 T GPIO_PortAPulldownSet
+00027534 T GPIO_PortBPulldownSet
+0002774c T GPIO_PortAOutDsSet
+00027f8e T GPIO_PortBOutDsSet
+00028182 T GPIO_RegisterResetMask
+0002818c T I2C_Init
+0002828e T I2C_IntEn
+000282a6 T I2C_IntClr
+000282b8 T I2C_IsAddressMatched
+000282c4 T I2C_SendStart
+000282d6 T I2C_ReceiveAcknowledge
+000282e0 T I2C_SendByte
+000282e8 T I2C_ReceiveByte
+000282f2 T I2C_ReceiveStart
+00028304 T I2C_SlaveReadWriteGet
+00028310 T I2C_SlaveReleaseI2C
+00028324 T I2S_BclkInvertSet
+00028354 T I2S_LrclkInvertSet
+00028386 T I2S_MonoModeSet
+000283b6 T I2S_SampleRateGet
+00028534 T I2S_SampleRateSet
+000286a2 T I2S_MasterModeSet
+00028712 T I2S_SlaveModeSet
+00028782 T I2S_ModuleTxEnable
+000287ac T I2S_ModuleRxEnable
+000287d6 T I2S_ModuleRxDisable
+00028800 T I2S_FadeTimeSet
+00028860 T I2S_FadeEnable
+0002889a T I2S_FadeDisable
+000288c8 T OTG_PortGetDP
+000288d6 T OTG_PortGetDM
+000288e4 T OTG_PortEnableDPPullUp
+0002890a T OTG_PortDisableDPPullUp
+00028930 T OTG_PortIsEnableDPPullUp
+00028940 T OTG_PortEnablePullDown
+00028966 T OTG_PortDisablePullDown
+0002898c T OTG_PortIsEnablePullDown
+00028998 T OTG_PortEnablePullUp500K
+000289be T OTG_PortDisablePullUp500K
+000289e4 T OTG_PortSetSpeed
+00028a0c T OTG_PortLinkCheck
+00028c50 T OTG_PortSetDetectMode
+00028c5a t OTG_DeviceWaitEnd
+00028cd0 T OTG_DeviceDisConnect
+00028ce2 T OTG_DeviceStallSend
+00028d40 T OTG_DeviceEndpointReset
+00028df4 T OTG_DeviceAddressSet
+00028e2e T OTG_DeviceInit
+00028eb0 T OTG_DeviceBusEventGet
+00028eba T OTG_DeviceControlSend
+00028f14 T OTG_DeviceControlReceive
+00028f8c T OTG_DeviceSetupReceive
+00028fe2 T UsbInterrupt
+00029034 T LoadFIFOData
+00029050 T UnloadFIFOData
+0002906c T Power_LDO12Config
+000291e8 T Remap_AddrRemapSet
+00029282 T Remap_AddrRemapDisable
+000292c2 T Remap_InitTcm
+000292f2 T Remap_DisableTcm
+00029306 T Reset_FlagGet
+00029310 T Reset_FlagClear
+00029324 T ROM_UserRegisterSet
+0002932e T ROM_UserRegisterGet
+0002933a T SysTickInit
+00029364 T SysTickDeInit
+00029378 T SysTimerIntFlagClear
+00029386 T ClockFreqGet
+000293b4 T Timer_Config
+00029568 T Timer_Start
+000295e0 T GetLibVersionDriver
+000295e6 T WDG_Enable
+0002961e T WDG_Disable
+00029642 T WDG_Feed
+0002964e T expander_init
+00029744 T expander_apply
+00029898 T expander_set_threshold
+000298ba T fast2db
+000298ee T fast2binary
+0002993c T silence_detector_init
+0002995e T silence_detector_apply
+000299a4 T eq_init
+00029ef0 T eq_init_float
+0002a43c T eq_configure_pregain
+0002a490 T eq_configure_filters
+0002a938 T eq_apply
+0002d9ac T eq_clear_delay_buffer
+0002d9f8 T platform_reset
+0002da30 T sniff_clk_get
+0002da3a T sniff_cntclk_get
+0002da40 T ld_channel_assess
+0002da72 T ld_read_clock
+0002da90 t ld_acl_rsw_evt_start_cbk
+0002daee t ld_acl_rx_sync2
+0002dba2 t ld_acl_rsw_end
+0002dd54 t ld_acl_sniff_enter
+0002de12 t ld_acl_sniff_evt_start_cbk
+0002dfce t ld_acl_rx_sync
+0002e0fc t ld_acl_sniff_exit
+0002e182 t ld_acl_tx_prog
+0002e44a t ld_acl_tx
+0002e7b6 t ld_acl_evt_start_cbk
+0002e8a8 t ld_acl_test_mode_update
+0002ec4c t ld_acl_end.isra.2
+0002ed42 t ld_acl_sched
+0002ee46 t ld_acl_rsw_start
+0002f0bc t ld_acl_sniff_sched
+0002f328 t ld_acl_sniff_evt_canceled_cbk
+0002f34a t ld_acl_sniff_trans_sched
+0002f434 t ld_acl_rsw_evt_canceled_cbk
+0002f46c t ld_acl_rsw_frm_cbk
+0002f868 t ld_acl_resched
+0002f8c4 t ld_acl_evt_stop_cbk
+0002f8f8 t ld_acl_evt_canceled_cbk
+0002f9c4 t ld_acl_rx_isr.isra.8
+0002f9ec t ld_acl_sniff_frm_cbk
+0002fad4 t ld_acl_frm_cbk
+0002fd7e T ld_fm_clk_isr
+0002fdaa T ld_fm_rx_isr
+0002fdc8 T ld_fm_frame_isr
+0002fe0e T ld_fm_sket_isr
+0002fe6c T ld_fm_prog_enable
+0002fe88 T ld_fm_prog_disable
+0002fea2 T ld_fm_prog_push
+0002ff68 T ld_sched_compute
+0002ffca T ld_sched_acl_remove
+0002ffe0 T ld_sched_sniff_add
+00030004 T ld_sched_sniff_remove
+00030024 T ld_util_fhs_unpk
+0003010c t ea_conflict_check
+000301c2 T ea_elt_cancel
+000302ca T ea_sw_isr
+000302fc T ea_time_get_halfslot_rounded
+0003031a T ea_time_get_slot_rounded
+00030346 t ea_prog_timer
+00030474 T ea_elt_insert
+00030690 T ea_elt_remove
+000306ee T ea_finetimer_isr
+0003083c T ea_alarm_clear
+0003087a T co_list_push_front
+00030886 T co_list_extract
+000308b6 T co_list_extract_after
+000308ce T co_list_insert_after
+00030904 T co_rand_byte
+0003090e T co_min
+00030916 T co_max
+0003091e T co_abs
+00030924 T h4tl_start
+00030926 T ke_event_set
+00030948 T ke_malloc
+000309ee T ke_free
+00030aa8 T ke_msg_alloc
+00030ade T ke_msg_send
+00030b02 T ke_msg_send_basic
+00030b10 T ke_queue_push
+00030b2c T rwip_prevent_sleep_set
+00030b46 T rwip_wakeup
+00030b58 T rwip_prevent_sleep_clear
+00030b72 T rwip_wakeup_end
+00030b90 T rwip_sleep_lpcycles_2_us
+00030bca T bt_intcntl_set
+00030bd2 T bt_intcntl_finetgtintmsk_setf
+00030be4 T bt_intack_clear
+00030bec T bt_intack_errorintack_clearf
+00030bf8 T bt_finetimecnt_get
+00030c02 T bt_deepslcntl_extwkupdsb_setf
+00030c18 T bt_deepslcntl_deep_sleep_corr_en_setf
+00030c2e T bt_deepslstat_get
+00030c38 T bt_finecntcorr_setf
+00030c42 T bt_clkncntcorr_pack
+00030c50 T bt_errortypestat_get
+00030c5a T bt_rftestcntl_sserrren_setf
+00030c70 T bt_rftestcntl_herrren_setf
+00030c86 T bt_rftestfreq_directloopbacken_setf
+00030c9c T bt_rftestfreq_testmodeen_setf
+00030cb2 T bt_rftestfreq_rxfreq_setf
+00030cc8 T bt_rftestfreq_txfreq_setf
+00030cdc T bt_finetimtgt_get
+00030ce6 T bt_finetimtgt_finetarget_setf
+00030cf0 T bt_sketclkn_getf
+00030cfa T bt_e_scochancntl_pack
+00030d1c T bt_e_scomutecntl_pack
+00030d3e T bt_e_scocurrenttxptr_pack
+00030d52 T bt_e_scocurrentrxptr_pack
+00030d66 T bt_e_scoltcntl_pack
+00030d88 T bt_e_scotrcntl_pack
+00030daa T em_bt_frcntl_format_getf
+00030dc0 T em_bt_frcntl_format_setf
+00030dde T em_bt_bitoff_getf
+00030df2 T em_bt_clkoff0_getf
+00030e06 T em_bt_clkoff1_getf
+00030e1a T em_bt_linkcntl_afhena_setf
+00030e3c T em_bt_linkcntl_laap_setf
+00030e5e T em_bt_linkcntl_whdsb_setf
+00030e80 T em_bt_linkcntl_acledr_setf
+00030ea2 T em_bt_linkcntl_aclltaddr_getf
+00030ebc T em_bt_linkcntl_aclltaddr_setf
+00030edc T em_bt_bdaddr_setf
+00030ef4 T em_bt_bch0_setf
+00030f08 T em_bt_bch1_setf
+00030f1c T em_bt_rxmaxbuf_bch2_pack
+00030f36 T em_bt_pwrcntl_fh_en_setf
+00030f56 T em_bt_pwrcntl_freq_setf
+00030f76 T em_bt_txrxcntl_rxthr_setf
+00030f96 T em_bt_txrxcntl_rxbcry_setf
+00030fb8 T em_bt_txrxcntl_rxcrypt_setf
+00030fd8 T em_bt_txrxcntl_txbcry_setf
+00030ff8 T em_bt_txrxcntl_txcrypt_setf
+00031016 T em_bt_txdescptr_get
+0003102a T em_bt_txdescptr_setf
+0003103e T em_bt_loopcntl_to_nb_setf
+0003105c T em_bt_loopcntl_att_nb_setf
+0003107a T em_bt_maxfrmtime_setf
+0003108e T em_bt_rxclkn0_getf
+000310a2 T em_bt_rxclkn1_getf
+000310b6 T em_bt_rxbit_rxbit_getf
+000310ce T em_bt_acltxstat_fcrc_setf
+000310f0 T em_bt_acltxstat_fnak_setf
+00031112 T em_bt_acltxstat_rswitch_setf
+00031134 T em_bt_aclrxstat_rxid_getf
+0003114c T em_bt_acldmpriocntl_pack
+00031170 T em_bt_txptr_pack
+00031188 T em_bt_txheader_txltaddr_setf
+000311a4 T em_bt_txpheader_pack
+000311c6 T bt_util_buf_lmp_tx_free
+0003120e T bt_util_buf_acl_rx_alloc
+00031222 T bt_util_buf_acl_tx_alloc
+00031236 T bt_util_buf_acl_tx_free
+000312a4 T rwbt_sleep_wakeup
+00031318 T rwbt_sleep_wakeup_end
+0003132e T GetLibVersionFatfsACC
+00031334 T cosf
+00031524 T floorf
+000315c8 T roundf
+00031628 T sinf
+00031854 T tanf
+000318a4 T expf
+00031a9c T powf
+000321f8 T __ieee754_rem_pio2f
+00032484 T __mathlib_flt_infnan2
+0003248c T __mathlib_flt_infnan
+00032494 T __mathlib_flt_underflow
+000324a0 T __mathlib_flt_overflow
+000324b0 T __mathlib_flt_invalid
+000324c0 T __mathlib_flt_divzero
+000324d8 T __ieee_status
+000324dc T __kernel_rem_pio2f
+000329d0 T __kernel_tanf
+00032bf8 T ref__mathlib_rredf2
+00032d48 T copysignf
+00032d60 T fabsf
+00032d6e T __fpclassifyf
+00032db0 T scalbnf
+00032e88 T __divdi3	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/config/nds32/lib1asmsrc-mculib.S:451
+00032ec8 T __udivdi3	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/config/nds32/lib1asmsrc-mculib.S:818
+00032ecc t fudiv_qrnnd	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/config/nds32/lib1asmsrc-mculib.S:961
+00032f24 T __udivmoddi4	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/config/nds32/lib1asmsrc-mculib.S:1152
+0003307c T __fixdfsi	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/config/nds32/lib1asmsrc-mculib.S:3666
+000330d0 T __fixunsdfsi	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/config/nds32/lib1asmsrc-mculib.S:3929
+00033120 T __adddf3	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/adddf3.c:35
+000336b0 T __muldf3	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/muldf3.c:35
+00033a9c T __floatunsidf	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/soft-fp/floatunsidf.c:36
+00033af6 T __lshrdi3	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/libgcc2.c:403
+00033b1e T __ashldi3	/home/sqa/build-ast300/build-toolchain/build-2017-03-15/source-packages/gcc-4.9.3-bsp-v4_1_0-branch/libgcc/libgcc2.c:431
+00033b44 T __errno
+00033b4c T memcmp
+00033b84 T memcpy
+00033bb0 T memset
+00033be0 T printf
+00033bea T puts
+00033c3a T rand
+00033c74 T strcpy
+00033c88 T strlen
+00033c94 t vprintf_help
+00033cc8 T vprintf
+00033d14 T do_printf
+000341bc t sep_frac
+000341ee T _printf_float
+000348c0 T abs
+000348c8 T _write
+00034968 r DmaChannelMap	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:100
+00035068 r DmaChannelMap	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:175
+00035190 r CSWTCH.29
+000351dc R ResourcesAppMask	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/mode_switch_api.c:47
+00035244 r DmaChannelMap	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/waiting_mode.c:76
+00035304 r __func__.11685
+00035504 R gSysVolArr	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:64
+000356dc R HPCList	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:460
+000356e4 R AudioEffectNameList_HFP	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:447
+00035820 R AudioEffectNameList	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:86
+000358f4 R Drc40CommandLen_tab	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:71
+00035950 R BassTrebGainTable	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:252
+00035990 R GAIN_CONTROL_TABLE	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:243
+00035a90 R DRC_DEFAULT_TABLE	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:211
+00035b74 R EQ_DEFAULT_TABLE	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:187
+00035dd4 R SupportSampleRateList	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:111
+00035e08 R MIC_BOOST_LIST	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:103
+00035e10 R DeltafTable	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:99
+00035e20 R AutoTuneSnapTbl	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:95
+00035e24 R AutoTuneKeyTbl	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:91
+00035e34 R EFFECT_TAB	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:39
+00035ee4 R AECBuf	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/effect_parameter/AECBuf.c:2
+0003613c R UsbAecBuf	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/effect_parameter/UsbAecBuf.c:2
+00036394 R Music	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/music_parameter/Music.c:2
+00036680 r sInitSysInfo	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/breakpoint.c:37
+000366f0 R GPIOKey_Init_Tab	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/io_key.c:58
+00036730 r CODEKEY_TAB	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/key.c:128
+00036744 r IOKEY_TAB	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/key.c:114
+000367fc R gainTab	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/my_i2c_process.c:9
+000368ac R SpectrumLevelTab	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/display/spectrum_display.c:33
+00036ef4 R MPUConfigTable	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/init-default.c:427
+00037118 R usbdebug_head	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:368
+0003711c R DeviceString_LangID	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:49
+00037120 R DeviceQualifier	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:42
+0003712c R InterFaceNum_HID	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:471
+00037134 R ConfigDescriptor_HID	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:462
+00037150 R InterFaceNum_AUDIO_USB_MIDI	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:458
+00037158 R ConfigDescriptor_AUDIO_USB_MIDI	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:428
+000371d0 R InterFaceNum_AUDIO_MIC_READER	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:425
+000371d8 R ConfigDescriptor_AUDIO_MIC_READER	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:375
+000372ec R InterFaceNum_MIC_READER	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:370
+000372f4 R ConfigDescriptor_MIC_READER	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:331
+000373b0 R InterFaceNum_AUDIO_READER	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:328
+000373b8 R ConfigDescriptor_AUDIO_READER	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:287
+0003746c R InterFaceNum_READER	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:283
+00037474 R ConfigDescriptor_READER	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:273
+00037494 R InterFaceNum_AUDIO_MIC_PHONE	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:270
+0003749c R ConfigDescriptor_AUDIO_MIC_PHONE	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:223
+00037598 R InterFaceNum_AUDIO_MIC	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:221
+000375a0 R ConfigDescriptor_AUDIO_MIC	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:156
+0003769c R InterFaceNum_MIC_ONLY	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:153
+000376a4 R ConfigDescriptor_MIC_ONLY	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:117
+00037748 R InterFaceNum_AUDIO_ONLY	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:113
+00037750 R ConfigDescriptor_AUDIO_ONLY	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:79
+000377ec R HidDataReportDescriptor	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:48
+00037810 R AudioCtrlReportDescriptor	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:25
+00037834 r audio_decoder_lib_version	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/audio/src/audio_decoder_api.c:151
+00037950 R driver_version
+00037980 r GIP.2871
+00037b04 r GI.2870
+00037bc8 r GR.2857
+00037c08 r GMC.2856
+00037ca0 R ld_acl_edr_sizes
+00037cb0 R ld_acl_edr_types
+00037cb8 R ld_acl_br_sizes
+00037cc4 R ld_acl_br_types
+00037ccc r prbs_64bytes
+00037d0c R rwip_priority
+00037d30 R fatfs_acc_version
+00037dd0 r powersof2to1over16all.2165
+00037e10 r powersof2to1over16bot.2164
+00037e50 r table.2150
+00037ed0 r powersof2to1over16top.2163
+00037f2c r npio2_hw
+00037fac r two_over_pi
+000382e4 r PIo2
+00038310 r init_jk
+0003836c R cst_libm_rredf
+00038384 r twooverpi.1600
+000383c0 A __ctxt_code_end
+000383c0 A __ctxt_code_start
+000383c0 A __data_lmastart
+000383c0 A __ram_code_end
+000383c0 A __ram_code_start
+000383c0 A __rand_code_end
+000383c0 A __rand_code_start
+00038a68 A EILM_SIZE
+20004000 d FreqAsyncSource	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_adjust.c:47
+20004000 D __data_start
+20004000 A _stack
+20004001 d WhetherRecMusic	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:54
+20004004 d Cnt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:51
+20004008 D SetChannel	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:50
+2000400c D AudioLibVer	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:85
+20004010 D IsEffectChange	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:51
+20004014 D tx_buf	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:40
+20004114 D gain_unit_aggregate	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:338
+20004154 D eq_param_aggregate	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:335
+20004174 D expander_unit_aggregate	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:333
+2000417c D drc_unit_aggregate	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:332
+20004188 D eq_unit_aggregate	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:330
+200041a8 d NVM_BAK_ADDR0	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/breakpoint.c:295
+200041ac d USB_Device_State	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/device_detect.c:72
+200041b0 d PreKeyIndex.9245
+200041b1 d MipsLog.8268
+200041b4 D HWdeviceList	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/user/misc.c:57
+200041c8 D gDeviceString_SerialNumber	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:58
+200041cc D gDeviceString_Manu	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:57
+200041d0 D gDeviceProductString	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:56
+200041d4 D InterFaceNumTab	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:488
+200041fc D ConfigDescriptorTab	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:474
+20004224 D DeviceDescriptor	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_descriptor.h:5
+20004238 d xNextTaskUnblockTime	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:226
+2000423c D BtHoscClkDiv
+2000423e D IsApllFreeRun
+2000423f D IsDpllFreeRun
+20004240 D rc_clk_freq
+20004244 D gSOCInFreq
+20004248 D gAPLLWorkFreq
+2000424c D gPLLWorkFreq
+20004250 D DMAEintTable
+20004270 D DMATintTable
+20004290 D DMADintTable
+200042b0 D DMAConfigTable
+200045dc D DMAChannelAllocMap
+200045fc d i2s_mclk1
+20004600 d i2s_mclk0
+20004604 D OtgPortDeviceEnable
+20004605 D OtgPortHostEnable
+20004606 D OtgPortDeviceSofTimeOut
+20004608 D OtgPortLinkState
+2000460c d Trim1V2Val
+20004610 D DelayMsFunc
+20004614 D gBtLstoDft
+20004618 D rs_role
+20004620 D co_default_bdaddr
+20004628 D cst_libm_sincosf
+20004644 D cst_libm_expf
+20004670 D twotokover4bot
+20004680 D twotokover4top
+20004690 D twotokover4all
+200046a0 D _NDS32_REENT__rand_next
+200046a8 S MixAudioFlag	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_process.c:58
+200046a8 S __bss_start
+200046a8 S _edata
+200046a9 S user_rLen	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:3296
+200046aa S FlashBootUpgradeFlag	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/upgrade.c:60
+200046ac S PcSetEnable	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:7148
+200046ae S EffStatusUpdata	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect.c:7149
+200046b0 S gKeyValue	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/key.c:48
+200046b2 S OtgPortDeviceDetectTime
+200046b4 S OtgPortLinkHoldTime
+200046b8 S music_treb_bass_eq_unit	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/bt_audio_app_src/audio/ctrlvars.h:1689
+200046bc S biquad_filter_buf	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/bt_audio_app_src/audio/ctrlvars.h:1708
+200046c4 S SoftwareFlag	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:247
+200046c8 S ModeResourceReady	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/mode_switch_api.c:140
+200046cc S pUserData	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:3297
+200046d0 S user_offset	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:3295
+200046d4 S temp_tick	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/device_detect.c:261
+200046d8 S IOKeyState	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/io_key.c:56
+200046dc S ConfigDescriptor	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:54
+200046e0 S InterfaceNum	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:55
+200046e4 S gDeviceString_Index	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:59
+200046e8 S Setup	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:51
+200046f0 S SysemMipsPercent	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:230
+200046f4 S unloaded_area
+200046f8 S rs_addr
+20004700 S lc_state
+20004704 S Audio_Event_param
+2000470c S rx_clk_rc_get
+20004710 S Crccnt_dela
+20004714 S Rc32K_freq
+20004718 S rx_clk_rc_get1
+2000471c S g_fat_fs
+20004720 b LineInPlayCt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/linein_mode.c:166
+20004724 b ResMallocFlag	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:298
+20004728 b WaitingPlayCt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/waiting_mode.c:147
+2000472c b Count	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_adjust.c:52
+20004730 b LastRise	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_adjust.c:51
+20004732 b AdjustValue	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_adjust.c:50
+20004734 b AsyncRemainLast	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_adjust.c:49
+20004738 b AsyncRemain	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_adjust.c:48
+2000473c b PeriodCount	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_adjust.c:46
+20004740 b AdjustLevelLow	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_adjust.c:45
+20004742 b AdjustLevelHigh	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_adjust.c:44
+20004744 B EchoAudioBuf	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_process.c:43
+20004748 B pcm_buf_2	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_process.c:29
+2000474c B pcm_buf_1	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_process.c:28
+20004750 B ChannelValid	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:53
+20004754 B gIsVolSetEnable	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:49
+20004755 B IsEffectSampleLenChange	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:50
+20004758 B communic_buf_w	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:47
+2000475c B effect_list_addr	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:45
+200047fc B effect_addr	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:43
+2000493c B effect_list	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:42
+200049dc B effect_sum	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:41
+200049dd B hid_tx_buf_is_used	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:36
+200049e0 B LoadAudioParamMutex	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:32
+200049e4 B AudioEffectMutex	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:31
+200049e8 b bp_info	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/breakpoint.c:34
+200049f0 b Pold.7829
+200049f4 b Nold.7830
+200049f8 b st1.7831
+200049f9 B usb_sleep	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/device_detect.c:265
+200049fa B otg_CommonUSB_Frame_temp	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/device_detect.c:264
+200049fc B sDevice_Inserted_Flag	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/device_detect.c:250
+20004a00 b sDevice_Init_state	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/device_detect.c:249
+20004a04 b dectect_cnt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/device_detect.c:91
+20004a06 B gFuncID	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/key.c:47
+20004a08 b RX_count.4746
+20004a09 b TX_count.4747
+20004a0a b RW_FLAG.4745
+20004a0b B RX_OVER	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/my_i2c_driver.c:42
+20004a0c b curRightLevel	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/display/spectrum_display.c:59
+20004a0d b curLeftLevel	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/display/spectrum_display.c:58
+20004a0e B deviceService_run	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/main.c:193
+20004a10 B SinkMuteDelay	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:55
+20004a14 b AudioState	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:53
+20004a18 B IsAudioCorePauseMsgSend	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_service.c:97
+20004a1c B IsAudioCorePause	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_service.c:96
+20004a20 b audioCoreServiceCt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_service.c:64
+20004a30 b IsBackUpFlag.8304
+20004a34 b Plug.8267
+20004a38 b msgSend.8266
+20004a3c b deviceServiceCt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/device_service.c:66
+20004a4c b displayServiceCt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/display_service.c:50
+20004a5c b HWDeviceTimer.12033
+20004a68 b HWDeviceConut.12035
+20004a69 b HWDeviceInit.12034
+20004a6c B SDIOMutex	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/sd_card.c:28
+20004a70 B UART1Mutex	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/uarts_interface.c:26
+20004a74 B UART0Mutex	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/uarts_interface.c:25
+20004a78 B pc_upgrade	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:365
+20004a7c B UDiskMutex	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/host/otg_host_udisk.c:30
+20004a80 b xBlockAllocatedBit	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/heap_5s.c:167
+20004a84 b xMinimumEverFreeBytesRemaining	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/heap_5s.c:161
+20004a88 b xFreeBytesRemaining	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/heap_5s.c:160
+20004a8c b pxEnd	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/heap_5s.c:156
+20004a90 b xStart	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/heap_5s.c:156
+20004aa4 b head	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/heap_5s.c:139
+20004ab8 B psw_1	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/port.c:268
+20004abc b psw_0	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/port.c:267
+20004ac0 B ulCriticalNesting	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/port.c:266
+20004ac4 b ulTotalRunTime	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:241
+20004ac8 b ulTaskSwitchedInTime	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:240
+20004acc b uxSchedulerSuspended	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:236
+20004ad0 b uxTaskNumber	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:225
+20004ad4 b xNumOfOverflows	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:224
+20004ad8 b xYieldPending	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:223
+20004adc b uxPendedTicks	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:222
+20004ae0 b xSchedulerRunning	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:221
+20004ae4 b uxTopReadyPriority	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:220
+20004ae8 b xTickCount	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:219
+20004aec b uxCurrentNumberOfTasks	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:218
+20004af0 b uxTasksDeleted	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:201
+20004af4 b xTasksWaitingTermination	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:200
+20004b08 b xPendingReadyList	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:196
+20004b1c b pxOverflowDelayedTaskList	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:195
+20004b20 b pxDelayedTaskList	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:194
+20004b24 b xDelayedTaskList2	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:193
+20004b38 b xDelayedTaskList1	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:192
+20004b4c b pxReadyTasksLists	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:191
+20004c14 B pxCurrentTCB	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/tasks.c:188
+20004c18 b gMcpsFullInstant	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:335
+20004c1c b SwitchOutCycle	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:331
+20004c20 b SwitchInCycle	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:331
+20004c24 b AllTaskCycle	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:331
+20004c28 b IdleTaskCycle	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/rtos_api/rtos_api.c:331
+20004c2c b sIsDac1InitOK
+20004c2d b sIsDac0InitOK
+20004c2e B OtgPortDetectPause
+20004c2f B gIsUsbRemove_USB1
+20004c30 B UsbIntEn
+20004c31 b XmcResumeCnt
+20004c34 b FlashBusyFlag
+20004c38 b EsmtFlag
+20004c3c B gSysTick
+20004c40 B bt_sniff_cntclk_f
+20004c44 B gPlatformResetFlag
+20004c48 B rs_idx
+20004c49 B rssi_cur
+20004c4c B ld_acl_cur_type
+20004c50 B rx_interfer_err_cnt
+20004c54 B rx_crc_err_cnt
+20004c58 B rx_hec_err_cnt
+20004c5c B rx_sync_err_cnt
+20004c60 b ld_acl_env
+20004c68 b ld_fm_env
+20004cb0 b ld_sched_env
+20004cb8 b time_msb.8807
+20004cbc b ea_env
+20004ce4 b ke_event_env
+20004d08 b rwip_env
+20004d18 b rwbt_sleep_us_comp
+20004d1c B _NDS32_REENT__errno
+20004d20 b output_idx
+20004d24 b output_buff
+20004d28 B eq7_filter_buf	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/bt_audio_app_src/audio/ctrlvars.h:1705
+20004d78 B eq2_filter_buf	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/bt_audio_app_src/audio/ctrlvars.h:1700
+20004dc8 B eq8_filter_buf	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/bt_audio_app_src/audio/ctrlvars.h:1706
+20004e18 B eq1_filter_buf	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/bt_audio_app_src/audio/ctrlvars.h:1699
+20004e68 B eq5_filter_buf	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/bt_audio_app_src/audio/ctrlvars.h:1703
+20004eb8 B eq3_filter_buf	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/bt_audio_app_src/audio/ctrlvars.h:1701
+20004f08 B eq_hfp_filter_buf	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/bt_audio_app_src/audio/ctrlvars.h:1716
+20004f58 B eq6_filter_buf	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/bt_audio_app_src/audio/ctrlvars.h:1704
+20004fa8 B eq4_filter_buf	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/bt_audio_app_src/audio/ctrlvars.h:1702
+20004ff8 B ModeTimer	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:255
+20005004 B mainAppCt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/apps/main_task.c:252
+20005054 B Audio_mode	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_effect_process.c:26
+20005064 B MenuTimer	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/audio_vol.c:58
+20005070 B user_write_buff	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:3298
+200050f0 B EffectChangeTimer	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:52
+200050fc B eff_addr_compare	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:44
+2000523c B user_rx_data	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:3294
+2000525c B communic_buf	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:46
+2000545c B cbuf	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/communication.c:48
+20005474 B gMyVars	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:34
+20005488 B gCtrlVars	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/audio/ctrlvars.c:33
+20005f68 B IOKeyScanTimer	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/io_key.c:55
+20005f74 B IOKeyWaitTimer	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/io_key.c:54
+20005f80 B RecvBuf	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/my_i2c_driver.c:41
+20005f8c B SendBuf	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/device/my_i2c_driver.c:40
+20005f98 B spectrumDisplayCt	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/display/spectrum_display.c:21
+20005fa8 B AudioCore	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/audio_core_api.c:54
+2000601c B ScanTimer	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/device_service.c:88
+20006028 B TimerBreakPoint	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/services/device_service.c:54
+20006034 B usb_buffer	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/retarget.c:79
+20006450 W _FP_BASE_
+20006450 W _SDA_BASE_
+20007034 B usb_fifo	/cygdrive/d/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/BT_Audio_APP/Debug/../bt_audio_app_src/startup/retarget.c:80
+20007044 B Request	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:52
+20007144 B hid_tx_buf	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/driver/driver_api/src/otg/device/otg_device_standard_request.c:36
+20007244 B xQueueRegistry	/cygdrive/D/2025_MV/lvgl_digital_aux/MVsB1_BT_Karaoke_SDK_v0.3.3/MVsB1_Base_SDK/middleware/rtos/freertos/src/queue.c:187
+20007284 B FpUsbIntProcess
+2000729c B SpiFlashInfo
+200072b0 B ld_env
+20007458 B ld_sched_params
+20007468 B rwip_rf
+200074a0 B rwip_heap_non_ret
+200078ac B rwip_heap_env
+200084b8 B rwip_heap_msg
+200087c4 B bt_util_buf_env
+20008874 B ke_env
+200088a0 B _end

@@ -1,0 +1,2 @@
+   text (code + rodata)	   data	    bss	    dec	    hex	filename
+ 230334 (149502 +  80832)	   1704	  16888	 248926	  3cc5e	BT_Audio_APP.adx

@@ -1,0 +1,2 @@
+RseFlashDriverModel=<?xml version\="1.0" encoding\="UTF-8" standalone\="yes"?><rseFlashDriverModel><addr>0x0</addr><eraseAll>true</eraseAll><flashDriver>D\:\\2025_MV\\lvgl_digtial_v02\\MVsB1_BT_Karaoke_SDK_v0.3.3\\MVsB1_Base_SDK\\tools\\mv_download_bp1x_v3.4.exe</flashDriver><imageFile>D\:\\2025_MV\\lvgl_digtial_v02\\MVsB1_BT_Karaoke_SDK_v0.3.3\\BT_Audio_APP\\Debug\\output\\BT_Audio_APP.bin</imageFile><lock>false</lock><unlock>false</unlock><verify>false</verify></rseFlashDriverModel>
+eclipse.preferences.version=1
